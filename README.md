@@ -8,7 +8,7 @@
 |---|---|
 | Kauã Gonçalves | [@KauaGoncalves27](https://github.com/KauaGoncalves27) |
 | Lucas Bastos Franco | [@LucasfcBastos](https://github.com/LucasfcBastos) |
-| _(nome a confirmar)_ | [@ThiagoPatrickR](https://github.com/ThiagoPatrickR) |
+| Thiago Patrick | [@ThiagoPatrickR](https://github.com/ThiagoPatrickR) |
 
 ## Fontes (dados reais e públicos)
 | Fonte | Publicador | Link |
