@@ -4,7 +4,11 @@
 **Pergunta-guia:** Como a Selic reagiu à inflação nos últimos 10 anos (out/2016 a set/2026), e o dólar acompanhou?
 
 ## Integrantes
-- _(preencher)_
+| Integrante | GitHub |
+|---|---|
+| Kauã Gonçalves | [@KauaGoncalves27](https://github.com/KauaGoncalves27) |
+| Lucas Bastos Franco | [@LucasfcBastos](https://github.com/LucasfcBastos) |
+| _(nome a confirmar)_ | [@ThiagoPatrickR](https://github.com/ThiagoPatrickR) |
 
 ## Fontes (dados reais e públicos)
 | Fonte | Publicador | Link |
