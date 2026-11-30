@@ -1,0 +1,8 @@
+﻿arquivo,fonte,publicador,formato,registros_brutos,coletado_em,url
+sgs_dolar_parte1.json,"BCB/SGS série 1 (dolar), parte 1",Banco Central,JSON (API),1253,2026-11-30 20:34,https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/10/2016&dataFinal=30/09/2021
+sgs_dolar_parte2.json,"BCB/SGS série 1 (dolar), parte 2",Banco Central,JSON (API),1255,2026-11-30 20:34,https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/10/2021&dataFinal=30/09/2026
+sgs_selic_parte1.json,"BCB/SGS série 432 (selic), parte 1",Banco Central,JSON (API),1826,2026-11-30 20:34,https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/10/2016&dataFinal=30/09/2021
+sgs_selic_parte2.json,"BCB/SGS série 432 (selic), parte 2",Banco Central,JSON (API),1826,2026-11-30 20:34,https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=01/10/2021&dataFinal=30/09/2026
+ibge_ipca_mensal.json,"IBGE/SIDRA tabela 1737, variável 63 (IPCA mensal)",IBGE,JSON (API),132,2026-11-30 20:34,https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/201511-202609
+ibge_ipca_12m.json,"IBGE/SIDRA tabela 1737, variável 2265 (IPCA 12 meses)",IBGE,JSON (API),121,2026-11-30 20:34,https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/201610-202609
+focus_ipca_12m.json,"BCB/Olinda, Focus: ExpectativasMercadoInflacao12Meses",Banco Central,JSON (API),10032,2026-11-30 20:34,"https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoInflacao12Meses?$filter=Indicador%20eq%20'IPCA'%20and%20Data%20ge%20'2016-10-01'%20and%20Data%20le%20'2026-09-30'&$format=json&$select=Indicador,Data,Suavizada,Media,Mediana,numeroRespondentes,baseCalculo"
