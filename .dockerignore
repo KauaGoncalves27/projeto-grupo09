@@ -7,3 +7,4 @@
 !dados/tratados/*.csv
 !sql/
 !sql/consultas.sql
+!sql/vw_painel_mensal.sql

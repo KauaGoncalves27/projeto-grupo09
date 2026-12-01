@@ -11,6 +11,7 @@ import pandas as pd
 BASE = Path(__file__).resolve().parent
 TRATADOS = BASE / "dados" / "tratados"
 BANCO = BASE / "dados" / "projeto.db"
+VIEW_FINAL = BASE / "sql" / "vw_painel_mensal.sql"
 
 ESQUEMAS = {
     "base_diaria_dolar_selic": {
@@ -101,6 +102,13 @@ def gerar_banco(tratados: Path = TRATADOS, banco: Path = BANCO) -> dict[str, int
                 if contagem != len(df):
                     raise RuntimeError(f"{tabela}: contagem do SQLite difere da contagem do CSV.")
                 contagens[tabela] = contagem
+
+            # A VIEW final (EDA) precisa ter um registro por mês da base integrada.
+            conexao.executescript(VIEW_FINAL.read_text(encoding="utf-8"))
+            (contagem,) = conexao.execute("SELECT COUNT(*) FROM vw_painel_mensal").fetchone()
+            if contagem != contagens["base_mensal_integrada"]:
+                raise RuntimeError("vw_painel_mensal: contagem difere da base mensal integrada.")
+            contagens["vw_painel_mensal"] = contagem
 
             if conexao.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
                 raise RuntimeError("Falha na verificação de integridade do banco SQLite.")
