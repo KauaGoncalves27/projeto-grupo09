@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!requirements.txt
+!gerar_banco.py
+!dados/
+!dados/tratados/
+!dados/tratados/*.csv
+!sql/
+!sql/consultas.sql

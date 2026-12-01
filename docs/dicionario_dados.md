@@ -4,7 +4,7 @@ Tabela final da integração (notebook 01). **120 linhas** (1 por mês, 2016-10 
 
 | Coluna | Tipo | Origem | Descrição |
 |---|---|---|---|
-| `mes` | object | BCB/SGS (data) | Mês de referência, AAAA-MM. Chave da tabela |
+| `mes` | str | BCB/SGS (data) | Mês de referência, AAAA-MM. Chave da tabela |
 | `ano` | int64 | derivada de mes | Ano do mês de referência |
 | `dolar_medio_rs` | float64 | BCB/SGS série 1 | Média do dólar PTAX venda nos dias úteis do mês, R$ por US$ |
 | `dolar_fim_rs` | float64 | BCB/SGS série 1 | Dólar PTAX venda no último dia útil do mês, R$ por US$ |

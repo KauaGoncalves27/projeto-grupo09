@@ -20,24 +20,50 @@
 
 URL exata, data da coleta e nº de registros de cada arquivo: [dados/brutos/registro_fontes.csv](dados/brutos/registro_fontes.csv).
 
-## Como rodar
-1. `pip install -r requirements.txt` (no Google Colab as bibliotecas já vêm instaladas).
-2. Abra `notebooks/01_extracao_integracao.ipynb` e execute tudo (Kernel → Restart & Run All).
-   - Se `dados/brutos/` já tiver os JSON, eles são lidos de lá; senão, o notebook baixa das APIs.
-   - No Colab, ao final, baixa um `.zip` com as pastas `dados/` e `docs/`.
+## Como executar os notebooks
+
+Use Python 3.11 ou mais recente com SQLite 3.37 ou mais recente.
+
+1. Instale as dependências na raiz do repositório com `python -m pip install -r requirements.txt`.
+2. Execute todas as células de [01_extracao_integracao.ipynb](notebooks/01_extracao_integracao.ipynb). O notebook usa os JSON de `dados/brutos/` e grava os CSVs em `dados/tratados/`. Quando falta um JSON, ele tenta baixar o arquivo da API correspondente.
+3. Execute todas as células de [02_etl_sql.ipynb](notebooks/02_etl_sql.ipynb). O notebook gera `dados/projeto.db` e exibe os resultados de [consultas.sql](sql/consultas.sql).
+
+Para gerar apenas o banco a partir dos CSVs existentes, execute `python gerar_banco.py`.
+
+## SQLite no Docker
+
+Com o Docker Desktop em execução, use estes comandos na raiz do repositório. O `Dockerfile` instala o cliente `sqlite3` e gera um banco a partir dos CSVs durante o build. O Compose monta `dados/` para usar o banco da sua cópia local e manter o arquivo entre execuções.
+
+```sh
+docker compose build
+docker compose run --rm --entrypoint python sqlite gerar_banco.py
+docker compose run --rm sqlite
+```
+
+No prompt `sqlite>`, liste as tabelas com `.tables`, consulte a estrutura com `.schema base_mensal_integrada` e execute as quatro consultas com `.read sql/consultas.sql`. Para sair, use `.quit`. O cliente abre o banco em modo somente leitura.
+
+Para executar o arquivo SQL diretamente, sem entrar no prompt:
+
+```sh
+docker compose run --rm sqlite ".read sql/consultas.sql"
+```
 
 ## Estrutura
 ```
 dados/brutos/      JSON originais das APIs + registro_fontes.csv
 dados/tratados/    CSVs após limpeza e integração
-notebooks/         01_extracao_integracao (CP1), 02_etl_sql, 03_eda_visualizacao
+dados/projeto.db   banco SQLite com cinco tabelas
+notebooks/         01_extracao_integracao e 02_etl_sql
 sql/               consultas.sql
+gerar_banco.py     carga dos CSVs no SQLite
+Dockerfile         build da imagem com o cliente SQLite e o banco
+compose.yaml       geração e acesso ao banco em contêiner
 figuras/           gráficos em PNG
 docs/              dicionario_dados.md, diagrama_fluxo.md, resumo executivo e pitch
 ```
 
 ## Status
 - [x] CP1: fontes e primeiro merge validado (`notebooks/01_extracao_integracao.ipynb`)
-- [ ] CP2: banco SQLite e consultas
+- [x] CP2: banco SQLite e consultas
 - [ ] CP3: perguntas, hipóteses e painel
 - [ ] Entrega final: resumo executivo e vídeo do pitch (link: _a definir_)
