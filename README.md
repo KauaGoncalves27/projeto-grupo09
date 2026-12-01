@@ -20,7 +20,14 @@
 
 URL exata, data da coleta e nº de registros de cada arquivo: [dados/brutos/registro_fontes.csv](dados/brutos/registro_fontes.csv).
 
-## Como executar os notebooks
+## Executar no Google Colab
+
+1. Abra o [notebook 01 no Colab](https://colab.research.google.com/github/KauaGoncalves27/projeto-grupo09/blob/main/notebooks/01_extracao_integracao.ipynb) e selecione **Ambiente de execução → Executar tudo** para validar as junções e gerar os dados tratados.
+2. Abra o [notebook 02 no Colab](https://colab.research.google.com/github/KauaGoncalves27/projeto-grupo09/blob/main/notebooks/02_etl_sql.ipynb) e execute tudo para gerar o SQLite, ver as quatro consultas e baixar `projeto.db`.
+
+Cada notebook baixa o repositório automaticamente em uma sessão nova do Colab. Você pode abrir o notebook 02 direto, pois os CSVs tratados já estão versionados no GitHub. O Docker é opcional.
+
+## Executar no Jupyter local
 
 Use Python 3.11 ou mais recente com SQLite 3.37 ou mais recente.
 
