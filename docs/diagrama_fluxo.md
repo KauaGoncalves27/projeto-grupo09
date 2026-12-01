@@ -26,6 +26,8 @@ flowchart TD
     BD --> SQL
     IL --> SQL
     FL --> SQL
+    SQL -->|"CTE + LAG + CASE WHEN<br/>sql/vw_painel_mensal.sql"| VW[VIEW vw_painel_mensal<br/>120 × 24]
+    VW -->|"notebook 03"| EDA[EDA, hipóteses H1 a H5<br/>e gráficos em figuras/]
 ```
 
 Chave harmonizada: **data** (diário) e **mês** (`Period[M]`, gravado como texto `AAAA-MM`).
