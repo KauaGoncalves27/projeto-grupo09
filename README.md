@@ -9,6 +9,7 @@
 | Kauã Gonçalves | [@KauaGoncalves27](https://github.com/KauaGoncalves27) |
 | Lucas Bastos Franco | [@LucasfcBastos](https://github.com/LucasfcBastos) |
 | Thiago Patrick | [@ThiagoPatrickR](https://github.com/ThiagoPatrickR) |
+| Paula Alves Porto | [@Pport0](https://github.com/Pport0) |
 
 ## Fontes (dados reais e públicos)
 | Fonte | Publicador | Link |
