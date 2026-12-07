@@ -10,6 +10,7 @@
 | Lucas Bastos Franco | [@LucasfcBastos](https://github.com/LucasfcBastos) |
 | Thiago Patrick | [@ThiagoPatrickR](https://github.com/ThiagoPatrickR) |
 | Paula Alves Porto | [@Pport0](https://github.com/Pport0) |
+| Camilly Christine Sacch Floriano | [@CamillyFloriano] (https://github.com/CamillyFloriano) |
 
 ## Fontes (dados reais e públicos)
 | Fonte | Publicador | Link |
