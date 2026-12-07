@@ -28,7 +28,7 @@ URL exata, data da coleta e nº de registros de cada arquivo: [dados/brutos/regi
 2. Abra o [notebook 02 no Colab](https://colab.research.google.com/github/KauaGoncalves27/projeto-grupo09/blob/main/notebooks/02_etl_sql.ipynb) e execute tudo para gerar o SQLite com a VIEW final, ver as doze consultas e baixar `projeto.db`.
 3. Abra o [notebook 03 no Colab](https://colab.research.google.com/github/KauaGoncalves27/projeto-grupo09/blob/main/notebooks/03_eda_visualizacao.ipynb) e execute tudo para ver as hipóteses, a análise exploratória e o rascunho do painel. No fim, ele baixa os gráficos em um ZIP.
 
-Cada notebook baixa o repositório automaticamente em uma sessão nova do Colab. Você pode abrir os notebooks 02 e 03 direto, pois os CSVs tratados já estão versionados no GitHub. O Docker é opcional.
+Cada notebook baixa o repositório automaticamente em uma sessão nova do Colab. Você pode abrir os notebooks 02 e 03 direto, pois os CSVs tratados já estão versionados no GitHub.
 
 ## Executar no Jupyter local
 
@@ -41,24 +41,6 @@ Use Python 3.11 ou mais recente com SQLite 3.37 ou mais recente.
 
 Para gerar apenas o banco a partir dos CSVs existentes, execute `python gerar_banco.py`.
 
-## SQLite no Docker
-
-Com o Docker Desktop em execução, use estes comandos na raiz do repositório. O `Dockerfile` instala o cliente `sqlite3` e gera um banco a partir dos CSVs durante o build. O Compose monta `dados/` para usar o banco da sua cópia local e manter o arquivo entre execuções.
-
-```sh
-docker compose build
-docker compose run --rm --entrypoint python sqlite gerar_banco.py
-docker compose run --rm sqlite
-```
-
-No prompt `sqlite>`, liste as tabelas com `.tables`, consulte a estrutura com `.schema base_mensal_integrada` e execute as doze consultas com `.read sql/consultas.sql`. A VIEW final aparece como `vw_painel_mensal`. Para sair, use `.quit`. O cliente abre o banco em modo somente leitura.
-
-Para executar o arquivo SQL diretamente, sem entrar no prompt:
-
-```sh
-docker compose run --rm sqlite ".read sql/consultas.sql"
-```
-
 ## Estrutura
 ```
 dados/brutos/      JSON originais das APIs + registro_fontes.csv
@@ -67,8 +49,6 @@ dados/projeto.db   banco SQLite com cinco tabelas e a VIEW vw_painel_mensal
 notebooks/         01_extracao_integracao, 02_etl_sql e 03_eda_visualizacao
 sql/               consultas.sql (12 consultas) e vw_painel_mensal.sql (VIEW final)
 gerar_banco.py     carga dos CSVs e criação da VIEW no SQLite
-Dockerfile         build da imagem com o cliente SQLite e o banco
-compose.yaml       geração e acesso ao banco em contêiner
 figuras/           gráficos em PNG
 docs/              dicionario_dados.md, diagrama_fluxo.md, resumo executivo e pitch
 ```

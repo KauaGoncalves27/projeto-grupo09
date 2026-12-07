@@ -3,3 +3,6 @@ __pycache__/
 *.zip
 .venv/
 venv/
+
+# Material de apoio do projeto (manter apenas localmente)
+Projeto Final/

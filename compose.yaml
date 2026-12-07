@@ -1,5 +1,0 @@
-services:
-  sqlite:
-    build: .
-    volumes:
-      - ./dados:/app/dados
