@@ -24,7 +24,8 @@ URL exata, data da coleta e nº de registros de cada arquivo: [dados/brutos/regi
 
 ## Vídeo do pitch
 
-🎥 **Link do vídeo: _a definir_** — cole aqui o endereço do YouTube (não listado) ou do Google Drive ("qualquer pessoa com o link"). O mesmo link deve ser enviado no AVA.
+🎥 **[Assista ao pitch no YouTube](https://youtu.be/ejFl7NNGy7E)** (5–7 min).
+Backup: **[pasta no Google Drive](https://drive.google.com/drive/folders/16kng3n8cAjagGtXChEJm8AKyLI6e3m5v?usp=sharing)**.
 
 Entrega final: [resumo executivo (PDF)](docs/resumo_executivo.pdf) · [slides do pitch (PDF)](docs/pitch_slides.pdf) · [slides do pitch (PPTX)](docs/pitch_slides.pptx).
 
@@ -64,4 +65,4 @@ docs/              dicionario_dados.md, diagrama_fluxo.md, resumo_executivo.pdf,
 - [x] CP2: banco SQLite e consultas (`notebooks/02_etl_sql.ipynb`, `sql/`)
 - [x] CP3: perguntas, hipóteses e painel final (`notebooks/03_eda_visualizacao.ipynb`, gráficos em `figuras/`)
 - [x] Entrega final: [resumo executivo](docs/resumo_executivo.pdf) e [slides do pitch](docs/pitch_slides.pdf) prontos
-- [ ] Vídeo do pitch gravado e link no README e no AVA
+- [x] Vídeo do pitch: [YouTube](https://youtu.be/ejFl7NNGy7E) (backup no [Google Drive](https://drive.google.com/drive/folders/16kng3n8cAjagGtXChEJm8AKyLI6e3m5v?usp=sharing)) — lembrar de enviar o link também no AVA
